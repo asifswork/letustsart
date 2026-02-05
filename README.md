@@ -1,6 +1,9 @@
 # letustsart
 
-Welcome to **letustsart** — the entrypoint/homepage for this repo.
+Welcome to **letustsart** — the entrypoint/homepage for this GitHub repo.
+
+## About
+This repository is my public homepage. I’ll update it as I add new work, notes, and daily creative output.
 
 ## Daily AI Image Pair
 Each day I add two images created with AI.
@@ -9,5 +12,6 @@ Each day I add two images created with AI.
 |---|---|---|---|
 | 2026-02-05 | ![AI image 1](images/2026-02-05-1.png) | ![AI image 2](images/2026-02-05-2.png) | Starter entry |
 
-## Quick Start
-Open `index.html` for the homepage view, or browse this README for the daily log.
+## Updates
+- New images and notes are added continuously.
+- The homepage view lives in `index.html`.
