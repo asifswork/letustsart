@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>letustsart</title>
+    <style>
+      :root {
+        --bg1: #f4efe7;
+        --bg2: #e7f0f3;
+        --ink: #1f2a2e;
+        --accent: #c66b3d;
+        --card: #fffaf3;
+      }
+      html, body {
+        height: 100%;
+        margin: 0;
+        font-family: "Georgia", "Times New Roman", serif;
+        color: var(--ink);
+        background: linear-gradient(135deg, var(--bg1), var(--bg2));
+      }
+      .wrap {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 48px 20px 64px;
+      }
+      h1 {
+        font-size: 48px;
+        margin: 0 0 8px;
+        letter-spacing: 0.5px;
+      }
+      p.lede {
+        font-size: 20px;
+        margin: 0 0 24px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid rgba(0,0,0,0.08);
+        border-radius: 16px;
+        padding: 24px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 16px;
+        margin-top: 16px;
+      }
+      .imgbox {
+        aspect-ratio: 4 / 3;
+        background: #f0e9df;
+        border: 2px dashed rgba(0,0,0,0.15);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 14px;
+        color: rgba(0,0,0,0.55);
+      }
+      .meta {
+        margin-top: 12px;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>letustsart</h1>
+      <p class="lede">Daily AI image pairs, collected and curated.</p>
+
+      <div class="card">
+        <strong>Daily AI Image Pair</strong>
+        <div class="grid">
+          <div class="imgbox">Image 1 placeholder</div>
+          <div class="imgbox">Image 2 placeholder</div>
+        </div>
+        <div class="meta">Date: 2026-02-05</div>
+      </div>
+    </div>
+  </body>
+</html>
